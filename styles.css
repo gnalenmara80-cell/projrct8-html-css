@@ -1,0 +1,209 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+   } 
+   
+   body {
+      background-color: powderblue;
+      margin: 0;
+      width: 100vw;
+      height: 100vw;
+    }
+    .navbar{
+      top: 0;
+      width: 100%;
+    }
+    
+ nav li{
+ float: left;
+ 
+ }
+
+ nav ul 
+  {
+   background-color:pink;
+    width: 100%;
+    height: 40px;
+    line-height: 40px;
+    margin-bottom: 5px;
+    list-style: none;
+ }
+nav li a{
+    font-size: 18px;
+    text-transform: uppercase;
+    padding: 0px 40px;
+    color: black;
+    text-decoration: none;
+}
+nav li a:hover{ 
+   color: red;
+   transition: all 0.2s ease-in-out 0s;
+}
+nav li a:active {
+   color:yellow;
+
+}
+
+ section header{
+    max-width: 100%;
+    height:100%;
+    line-height:auto;
+    background-color:whitesmoke;
+    text-align: center;
+    display: block;
+ }
+ 
+ .services h2 {
+   text-align: center;
+   background-color: peachpuff;
+   color: black;
+   
+}
+
+.contact{
+      width: 100%;
+      height: 400px;
+      background-color: pink;
+      text-align: center;
+      margin-bottom: 10px;
+      
+   }
+   .direction{
+      width: 100%;
+      height: 400px;
+      background-color: pink;
+      text-align: center;
+      margin-bottom: 10px;
+      
+   }
+   .direction h3{
+      color: gray;
+   }
+   main p {
+     float: left;
+
+   }
+   .footerbar{
+   bottom: 0;
+      height: 50px;
+      background-color: pink;
+      text-align: center;
+      line-height: 50px;
+
+  }
+   section footer a{
+         font-size: 18px;
+         text-transform: uppercase;
+         padding: 0px 40px;
+         color: black;
+         text-decoration: none;
+   }
+
+   section footer a:hover{
+      color: black;
+   }
+section footer a:active{ 
+   color: blue;
+
+}
+div.gallery{
+   background-color: whitesmoke;
+}
+
+.services h2{
+   text-align: center;
+}
+.services{
+   padding: 3px;
+   
+}
+.services h4 {
+   margin: 0 auto;
+    padding: 0 30px;
+    max-width: 100%;
+
+}
+.services p {
+   margin: 0 auto;
+   max-width: 100%;
+   padding: 0 30px;
+   text-align: justify;
+}
+
+.intro{ background-color: pink;}
+.intro h1{
+   text-align: center;
+}
+
+
+img{
+   max-width: 100%;
+   height: auto;
+}
+.about h2{ 
+   text-align: center;
+   background-color:peachpuff;
+   color: black;
+}
+.dots{
+   text-align: center;
+   color: gray;
+   
+}
+.number {
+   text-align: center;
+
+}
+.faq-list h3 , p {
+   margin: 0 auto;
+    padding: 0 80px;
+    max-width: 100%;
+    font-style: italic;
+
+}
+
+.faq-list h2{ 
+   background-color: whitesmoke;
+   text-align: center;
+   font-style: italic;
+   color: gray;
+}
+#wrapper{
+   width: 80%s;
+   margin: 0 auto;
+}
+   
+form {width: 80%; margin: 0;}
+form {background-color: black; color: white; border: 2px solid white; padding: 30px; 
+background-color: black;}
+label {font-weight: bold;}
+
+
+ 
+@media (max-width: 600px) { 
+   .wrapper-main{ width: 100%;
+   }
+}
+   @media (min-width: 700px) { 
+     .wrapper-main{ width: 100%;}
+    
+     }
+
+     @media screen and (min-width: 400px) {
+      body {
+        background-color:white;
+      }
+   }
+    
+   @media screen and (max-width: 800px) {
+     body {
+       background-color: darkcyan;
+     }
+  }
+  @media only screen and (max-width: 600px) {
+   body {
+     background-color: lightblue;
+   }
+ }
